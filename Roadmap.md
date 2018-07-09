@@ -31,6 +31,11 @@
          - [ ] count of departments
 
          - [ ] selections by grade, skills, etc
+- [ ] UI Kit 
+
+- [ ] UI templates (a few common pages)
+
+- [ ] React.js UI (TBD, might be like another project)
 
 
 ### Version 0.2
