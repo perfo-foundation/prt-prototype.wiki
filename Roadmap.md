@@ -1,6 +1,6 @@
-Roadmap for the project
+# Roadmap for the project
 
-Version 0.1.
+### Version 0.1.
 
 - [ ] basic service with possibilities to:
   
@@ -33,7 +33,7 @@ Version 0.1.
          - [ ] selections by grade, skills, etc
 
 
-Version 0.2
+### Version 0.2
 
 - [ ] set user goals for different periods
 
@@ -46,7 +46,7 @@ Version 0.2
 - [ ] end points to get these extended statistics
 
 
-Version 0.3
+### Version 0.3
 
 - [ ] reviews by employees
 
@@ -57,7 +57,7 @@ Version 0.3
       - [ ] get statistics for teams, departments 
 
 
-Version 0.4
+### Version 0.4
 
  - [ ] extended statistics
 
@@ -74,9 +74,9 @@ Version 0.4
 
 
 ***
-**APPLICATIONS**
+## **APPLICATIONS**
 
-Application 1. Extension to export statistics in different views.
+### Application 1. Extension to export statistics in different views.
 
 There will be a web service (PRTool generally) where there is a link/button to Export tool. Export tool might be as external application (e.g. like office online when we open it from micorosoft web site). That means it can have either its own back-end on the another port and front-end. 
 
